@@ -1,1 +1,0 @@
-This link will take you to a live video demo.
